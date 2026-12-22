@@ -1,6 +1,6 @@
 # 做视频用的 skill
 
-**写稿、配音、画面、音乐、整片：十一个 skill，加一个双击就能玩的小机器人。都是我做片子时攒下来的。**
+我做视频时写的十一个 skill，分写稿和声音、画面、音乐和卡点、整条流程四组。另外还有一个可以打开玩的小机器人。
 
 给 Claude Code 这类 AI 编程助手用。装上以后不用记命令，用平常说话的方式叫它做事就行。
 
@@ -9,33 +9,33 @@
 ### 写稿和声音
 
 <p align="center">
-<a href="https://github.com/syydaniel/renwei"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/renwei-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/renwei-light.svg" width="250" alt="人味：查出稿子里的 AI 味，改回你自己的话"></picture></a>
-<a href="https://github.com/syydaniel/kaikou"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kaikou-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kaikou-light.svg" width="250" alt="开口：让克隆的声音，一开口就说人话"></picture></a>
-<a href="https://github.com/syydaniel/shaguokelong-qwen-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/shaguokelong-qwen-tts-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/shaguokelong-qwen-tts-light.svg" width="250" alt="声音克隆傻瓜包：点点网页，就能用自己的声音配音"></picture></a>
+<a href="https://github.com/syydaniel/renwei"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/renwei-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/renwei-light.svg" width="250" alt="人味：帮你把口播稿里的 AI 腔改掉"></picture></a>
+<a href="https://github.com/syydaniel/kaikou"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kaikou-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kaikou-light.svg" width="250" alt="开口：用克隆的声音配旁白，从录音到后期"></picture></a>
+<a href="https://github.com/syydaniel/shaguokelong-qwen-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/shaguokelong-qwen-tts-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/shaguokelong-qwen-tts-light.svg" width="250" alt="声音克隆傻瓜包：双击安装，在网页上克隆自己的声音"></picture></a>
 </p>
 
 ### 画面
 
 <p align="center">
-<a href="https://github.com/syydaniel/kazi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kazi-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kazi-light.svg" width="250" alt="卡字：讲解动画的画面，落在念到的那个字上"></picture></a>
-<a href="https://github.com/syydaniel/zhenshi-kaiguan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/zhenshi-kaiguan-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/zhenshi-kaiguan-light.svg" width="250" alt="真实感开关：纯代码渲染，做得像拍出来的一样"></picture></a>
-<a href="https://github.com/syydaniel/xiaoka"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/xiaoka-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/xiaoka-light.svg" width="250" alt="小卡：电视机脑袋的主持小机器人，双击就能玩"></picture></a>
+<a href="https://github.com/syydaniel/kazi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kazi-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/kazi-light.svg" width="250" alt="卡字：做讲解动画，动作对上旁白的字"></picture></a>
+<a href="https://github.com/syydaniel/zhenshi-kaiguan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/zhenshi-kaiguan-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/zhenshi-kaiguan-light.svg" width="250" alt="真实感开关：用代码渲染写实的 3D 画面"></picture></a>
+<a href="https://github.com/syydaniel/xiaoka"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/xiaoka-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/xiaoka-light.svg" width="250" alt="小卡：three.js 做的小机器人，打开网页就能玩"></picture></a>
 </p>
 
 ### 音乐和卡点
 
 <p align="center">
-<a href="https://github.com/syydaniel/qufeng-huanyou"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/qufeng-huanyou-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/qufeng-huanyou-light.svg" width="250" alt="曲风环游：一首曲子进去，八个国家的版本出来"></picture></a>
-<a href="https://github.com/syydaniel/dilixian-zuoqu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/dilixian-zuoqu-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/dilixian-zuoqu-light.svg" width="250" alt="地理线作曲：沿一条纬线走一圈，把海拔变成曲子"></picture></a>
-<a href="https://github.com/syydaniel/face-aligned-montage"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/face-aligned-montage-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/face-aligned-montage-light.svg" width="250" alt="人脸对齐快剪：几百张照片卡着拍子切，眼睛不挪位"></picture></a>
+<a href="https://github.com/syydaniel/qufeng-huanyou"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/qufeng-huanyou-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/qufeng-huanyou-light.svg" width="250" alt="曲风环游：把一段旋律改成八个国家的风格"></picture></a>
+<a href="https://github.com/syydaniel/dilixian-zuoqu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/dilixian-zuoqu-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/dilixian-zuoqu-light.svg" width="250" alt="地理线作曲：用一条纬线上的海拔写曲子，再做成 MV"></picture></a>
+<a href="https://github.com/syydaniel/face-aligned-montage"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/face-aligned-montage-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/face-aligned-montage-light.svg" width="250" alt="人脸对齐快剪：按音乐节拍剪人脸，眼睛位置不动"></picture></a>
 </p>
 
 ### 整条流程
 
 <p align="center">
-<a href="https://github.com/syydaniel/taowa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/taowa-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/taowa-light.svg" width="250" alt="套娃：把讲 skill 的视频从选题做到发布包"></picture></a>
-<a href="https://github.com/syydaniel/juzu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/juzu-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/juzu-light.svg" width="250" alt="剧组：一个人的知识视频剧组，从稿子到出片"></picture></a>
-<a href="https://github.com/syydaniel/duihua-bian-jineng"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/duihua-bian-jineng-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/duihua-bian-jineng-light.svg" width="250" alt="对话变技能：把来回改过的对话，整理成一个 skill"></picture></a>
+<a href="https://github.com/syydaniel/taowa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/taowa-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/taowa-light.svg" width="250" alt="套娃：做介绍 AI skill 的视频，从选题到发布包"></picture></a>
+<a href="https://github.com/syydaniel/juzu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/juzu-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/juzu-light.svg" width="250" alt="剧组：做 B 站长视频，从写稿到达芬奇出片"></picture></a>
+<a href="https://github.com/syydaniel/duihua-bian-jineng"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/duihua-bian-jineng-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/duihua-bian-jineng-light.svg" width="250" alt="对话变技能：把一段对话整理成能反复用的 skill"></picture></a>
 </p>
 
 ## 怎么选
@@ -43,12 +43,12 @@
 | 你想做的事 | 用这个 |
 | --- | --- |
 | 稿子写好了，念出来却不像自己说的话 | **[人味](https://github.com/syydaniel/renwei)** |
-| 要用自己的声音配旁白，并且愿意花时间把它做到像真人 | **[开口](https://github.com/syydaniel/kaikou)** |
+| 要用自己的声音配旁白，愿意多花点时间把效果做好 | **[开口](https://github.com/syydaniel/kaikou)** |
 | 第一次克隆自己的声音，想双击安装、照着网页一步步点 | **[声音克隆傻瓜包](https://github.com/syydaniel/shaguokelong-qwen-tts)** |
 | 做任何题材的讲解动画，希望画面跟着旁白走 | **[卡字](https://github.com/syydaniel/kazi)** |
-| 要一个看着像实拍的 3D 镜头，又不想用视频生成模型或 Blender | **[真实感开关](https://github.com/syydaniel/zhenshi-kaiguan)** |
+| 要一个写实的 3D 镜头，不想用视频生成模型或 Blender | **[真实感开关](https://github.com/syydaniel/zhenshi-kaiguan)** |
 | 想给视频加一个会动、会对口型的小主持人，或者想知道它为什么看着像活的 | **[小卡](https://github.com/syydaniel/xiaoka)** |
-| 手上有一段旋律，想听它在日本、印度、西班牙会变成什么样 | **[曲风环游](https://github.com/syydaniel/qufeng-huanyou)** |
+| 手上有一段旋律，想听听日本、印度、西班牙风格的版本 | **[曲风环游](https://github.com/syydaniel/qufeng-huanyou)** |
 | 想把一条真实的纬线做成一首曲子和一支 MV | **[地理线作曲](https://github.com/syydaniel/dilixian-zuoqu)** |
 | 有几百段自己的视频和照片，想做一条同一张脸的卡点快剪 | **[人脸对齐快剪](https://github.com/syydaniel/face-aligned-montage)** |
 | 要讲一个 skill、MCP 或插件，教别人装上并用起来 | **[套娃](https://github.com/syydaniel/taowa)** |
@@ -113,7 +113,7 @@ curl -fsSL https://raw.githubusercontent.com/syydaniel/skills/main/install.sh | 
 | **[卡字](https://github.com/syydaniel/kazi)** | Apple 芯片的 Mac | Node.js、Python、ffmpeg；配音、对字和配乐的模型都在本机跑 | 稿子、配音、样片、成片，四处 |  |
 | **[真实感开关](https://github.com/syydaniel/zhenshi-kaiguan)** | 在 Apple 芯片的 Mac 上验证过 | Node.js 18 以上、ffmpeg、Chrome | 先交镜头设计和灰模，再一级一级打开 | [看](https://www.bilibili.com/video/BV179WZ6REYX/) |
 | **[小卡](https://github.com/syydaniel/xiaoka)** | 都行 | 一个新版浏览器，不用装东西 | 无 | [看](https://www.bilibili.com/video/BV1y9yuzAESs/) |
-| **[曲风环游](https://github.com/syydaniel/qufeng-huanyou)** | 在 Apple 芯片的 Mac 上跑过 | Python 和 fluidsynth；上色可选装 ACE-Step | 像不像，最后交给你的耳朵 | [看](https://www.bilibili.com/video/BV1f2sj6GEN4/) |
+| **[曲风环游](https://github.com/syydaniel/qufeng-huanyou)** | 在 Apple 芯片的 Mac 上跑过 | Python 和 fluidsynth；上色可选装 ACE-Step | 像不像当地的音乐，由你来听 | [看](https://www.bilibili.com/video/BV1f2sj6GEN4/) |
 | **[地理线作曲](https://github.com/syydaniel/dilixian-zuoqu)** | 在 Apple 芯片的 Mac 上跑过 | Python 3.11 以上、曲风环游、Remotion，以及 Suno 付费档 | 每一步都停下来给你看或给你听 | [看](https://www.bilibili.com/video/BV1GU1gzJEEv/) |
 | **[人脸对齐快剪](https://github.com/syydaniel/face-aligned-montage)** | Mac | DaVinci Resolve、Python、你自己的素材 | 无 |  |
 | **[套娃](https://github.com/syydaniel/taowa)** | Apple 芯片的 Mac | Node.js、ffmpeg、本机的配音和配乐模型，一段自己的录音 | 选题、稿子、成片，三处 |  |
@@ -128,18 +128,18 @@ Eleven skills for making videos with an AI coding agent such as Claude Code, cov
 
 | Skill | What it does | Needs | Runs on |
 | --- | --- | --- | --- |
-| [Renwei](https://github.com/syydaniel/renwei) | Finds the AI-sounding parts of a Chinese voice-over script and rewrites them in your own words | Python 3.9+, nothing else | Any |
-| [Kaikou](https://github.com/syydaniel/kaikou) | Makes a cloned voice sound like a person, from recording to final audio | About 20 minutes of recording; three cloning models run locally | Apple silicon Mac |
-| [One-click voice cloning](https://github.com/syydaniel/shaguokelong-qwen-tts) | Clone your own voice from a local web page, no command line needed | 8 to 12 GB of space and a quiet room | Apple silicon Mac, or Windows with an NVIDIA GPU |
-| [Kazi](https://github.com/syydaniel/kazi) | Makes explainer animation land on the exact word being spoken | Node.js, Python, ffmpeg; voice, alignment and music models run locally | Apple silicon Mac |
-| [Realism Switch](https://github.com/syydaniel/zhenshi-kaiguan) | Photoreal 3D shots from pure code, with seven rendering switches | Node.js 18+, ffmpeg, Chrome | Verified on Apple silicon Macs |
-| [Xiaoka](https://github.com/syydaniel/xiaoka) | A TV-headed robot host built in three.js; double-click to play with it | A recent browser, nothing to install | Any |
-| [Tune Around the World](https://github.com/syydaniel/qufeng-huanyou) | Turns one simple tune into versions from eight countries | Python and fluidsynth; ACE-Step is optional | Tested on Apple silicon Macs |
-| [Latitude Composer](https://github.com/syydaniel/dilixian-zuoqu) | Follows a line of latitude around the Earth and turns the elevation into music and a synced film | Python 3.11+, Tune Around the World, Remotion, and a paid Suno plan | Tested on Apple silicon Macs |
-| [Face-Aligned Montage](https://github.com/syydaniel/face-aligned-montage) | Cuts hundreds of photos and clips to the beat with the eyes pinned in place | DaVinci Resolve, Python and your own footage | Mac |
-| [Taowa](https://github.com/syydaniel/taowa) | Takes a video about an AI skill from topic to publish-ready package | Node.js, ffmpeg, local voice and music models, and a recording of yourself | Apple silicon Mac |
-| [Juzu](https://github.com/syydaniel/juzu) | A one-person crew for long Bilibili explainers, from script to final cut | Node.js, Chrome, ffmpeg, DaVinci Resolve, local voice and music models, and a recording of yourself | Apple silicon Mac |
-| [Chat to Skill](https://github.com/syydaniel/duihua-bian-jineng) | Turns a chat full of corrections into a reusable skill | Python 3.9+, nothing else | Any |
+| [Renwei](https://github.com/syydaniel/renwei) | Edits AI-sounding phrasing out of Chinese voice-over scripts | Python 3.9+, nothing else | Any |
+| [Kaikou](https://github.com/syydaniel/kaikou) | Records, clones and finishes voice-overs in your own voice | About 20 minutes of recording; three cloning models run locally | Apple silicon Mac |
+| [One-click voice cloning](https://github.com/syydaniel/shaguokelong-qwen-tts) | Voice cloning on your own computer, run from a web page | 8 to 12 GB of space and a quiet room | Apple silicon Mac, or Windows with an NVIDIA GPU |
+| [Kazi](https://github.com/syydaniel/kazi) | Explainer animation timed to the words of the voice-over | Node.js, Python, ffmpeg; voice, alignment and music models run locally | Apple silicon Mac |
+| [Realism Switch](https://github.com/syydaniel/zhenshi-kaiguan) | Realistic 3D frames and video rendered from code, in seven levels you switch on one by one | Node.js 18+, ffmpeg, Chrome | Verified on Apple silicon Macs |
+| [Xiaoka](https://github.com/syydaniel/xiaoka) | A small TV-headed robot built in three.js, with a page you can play with | A recent browser, nothing to install | Any |
+| [Tune Around the World](https://github.com/syydaniel/qufeng-huanyou) | Rearranges a simple tune in the styles of eight countries | Python and fluidsynth; ACE-Step is optional | Tested on Apple silicon Macs |
+| [Latitude Composer](https://github.com/syydaniel/dilixian-zuoqu) | Writes music from the elevation along a line of latitude and makes a synced video | Python 3.11+, Tune Around the World, Remotion, and a paid Suno plan | Tested on Apple silicon Macs |
+| [Face-Aligned Montage](https://github.com/syydaniel/face-aligned-montage) | Cuts hundreds of clips and photos of one face to the beat, with the eyes kept in the same spot | DaVinci Resolve, Python and your own footage | Mac |
+| [Taowa](https://github.com/syydaniel/taowa) | Makes videos about AI skills, from picking a topic to the upload package | Node.js, ffmpeg, local voice and music models, and a recording of yourself | Apple silicon Mac |
+| [Juzu](https://github.com/syydaniel/juzu) | Makes 10 to 20 minute Bilibili explainers, from the script to the final render in DaVinci Resolve | Node.js, Chrome, ffmpeg, DaVinci Resolve, local voice and music models, and a recording of yourself | Apple silicon Mac |
+| [Chat to Skill](https://github.com/syydaniel/duihua-bian-jineng) | Turns a long back-and-forth with an AI into a reusable skill | Python 3.9+, nothing else | Any |
 
 Install one or more by repository name, for example `kazi`:
 

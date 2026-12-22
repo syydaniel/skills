@@ -9,18 +9,18 @@
 set -u
 
 LIST='
-renwei|plugin|人味|查出稿子里的 AI 味，改回你自己的话
-kaikou|plugin|开口|让克隆的声音，一开口就说人话
-shaguokelong-qwen-tts|app|声音克隆傻瓜包|点点网页，就能用自己的声音配音
-kazi|plugin|卡字|讲解动画的画面，落在念到的那个字上
-zhenshi-kaiguan|plugin|真实感开关|纯代码渲染，做得像拍出来的一样
-xiaoka|demo|小卡|电视机脑袋的主持小机器人，双击就能玩
-qufeng-huanyou|plugin|曲风环游|一首曲子进去，八个国家的版本出来
-dilixian-zuoqu|git|地理线作曲|沿一条纬线走一圈，把海拔变成曲子
-face-aligned-montage|bundle|人脸对齐快剪|几百张照片卡着拍子切，眼睛不挪位
-taowa|git|套娃|把讲 skill 的视频从选题做到发布包
-juzu|git|剧组|一个人的知识视频剧组，从稿子到出片
-duihua-bian-jineng|plugin|对话变技能|把来回改过的对话，整理成一个 skill
+renwei|plugin|人味|帮你把口播稿里的 AI 腔改掉
+kaikou|plugin|开口|用克隆的声音配旁白，从录音到后期
+shaguokelong-qwen-tts|app|声音克隆傻瓜包|双击安装，在网页上克隆自己的声音
+kazi|plugin|卡字|做讲解动画，动作对上旁白的字
+zhenshi-kaiguan|plugin|真实感开关|用代码渲染写实的 3D 画面
+xiaoka|demo|小卡|three.js 做的小机器人，打开网页就能玩
+qufeng-huanyou|plugin|曲风环游|把一段旋律改成八个国家的风格
+dilixian-zuoqu|git|地理线作曲|用一条纬线上的海拔写曲子，再做成 MV
+face-aligned-montage|bundle|人脸对齐快剪|按音乐节拍剪人脸，眼睛位置不动
+taowa|git|套娃|做介绍 AI skill 的视频，从选题到发布包
+juzu|git|剧组|做 B 站长视频，从写稿到达芬奇出片
+duihua-bian-jineng|plugin|对话变技能|把一段对话整理成能反复用的 skill
 '
 
 DEST="${SKILLS_DIR:-$HOME/.claude/skills}"

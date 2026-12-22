@@ -70,7 +70,7 @@ def block_card(s):
     rows.append(("看视频", films or f"[B 站主页]({SPACE})"))
     out = ["| 一眼看懂 | |", "| --- | --- |"] + [f"| {a} | {b} |" for a, b in rows]
     if s["install"] in ("plugin", "git", "bundle"):
-        out += ["", "装它，或者更新它（已经装过的会更新到最新，你自己的配置不会动）：", "", "```bash", one_install(s), "```"]
+        out += ["", "装它，或者更新它（装过的会更新到最新版，你的配置不会动）：", "", "```bash", one_install(s), "```"]
     out += ["", f"<sub>**{s['en']}.** {s['line_en']}. Needs: {s['need_en']}. Runs on: {s['platform_en']}.</sub>"]
     return "\n".join(out)
 
@@ -126,7 +126,7 @@ def readme():
     en += [f"| [{s['en']}]({GH}/{s['repo']}) | {s['line_en']} | {s['need_en']} | {s['platform_en']} |" for s in SKILLS]
     return "\n".join([
         "# 做视频用的 skill", "",
-        "**写稿、配音、画面、音乐、整片：十一个 skill，加一个双击就能玩的小机器人。都是我做片子时攒下来的。**", "",
+        "我做视频时写的十一个 skill，分写稿和声音、画面、音乐和卡点、整条流程四组。另外还有一个可以打开玩的小机器人。", "",
         "给 Claude Code 这类 AI 编程助手用。装上以后不用记命令，用平常说话的方式叫它做事就行。", "",
         f"[怎么选](#怎么选) · [安装](#安装) · [English](#english) · [B 站]({SPACE}) · [代码画风图鉴]({GH}/awesome-code-animation)", "",
         *cards,
