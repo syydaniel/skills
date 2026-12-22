@@ -1,9 +1,9 @@
 {
   "_说明": "总表、插件市场和安装名单都从这里生成。改完运行 python3 scripts/sync.py，加上 --repos 目录可以把各仓库 README 里的横幅和页脚一起更新。",
   "groups": [
-    {"key": "voice", "name": "写稿和声音", "en": "Script and voice"},
+    {"key": "voice", "name": "写稿和配音", "en": "Script and voice"},
     {"key": "picture", "name": "画面", "en": "Picture"},
-    {"key": "music", "name": "音乐和卡点", "en": "Music and beat-sync"},
+    {"key": "music", "name": "音乐和声音", "en": "Music and sound"},
     {"key": "flow", "name": "整条流程", "en": "Full workflows"}
   ],
   "skills": [
@@ -59,14 +59,23 @@
       "film2": ["BV1fbsk6SERa", "第二版实测"]
     },
     {
-      "repo": "xiaoka", "name": "小卡", "en": "Xiaoka", "group": "picture", "install": "demo",
-      "line": "three.js 做的小机器人，可以打开玩",
-      "line_en": "A small TV-headed robot built in three.js, with a page you can play with",
-      "use": "视频里缺一个会动、会对口型的小主持人",
-      "say": "",
-      "need": "一个新版的浏览器",
-      "platform": "都可以",
-      "film": ["BV1y9yuzAESs", "小卡是怎么做出来的"]
+      "repo": "face-aligned-montage", "name": "人脸对齐快剪", "en": "Face-Aligned Montage", "group": "picture", "install": "bundle",
+      "line": "几百张脸按节拍剪，眼睛位置不动",
+      "line_en": "Cuts hundreds of clips and photos of one face to the beat, with the eyes kept in the same spot",
+      "use": "攒了很多自拍，想剪一条同一张脸的卡点视频",
+      "say": "用人脸对齐快剪，把这个文件夹做成一条开场",
+      "need": "DaVinci Resolve、Python 和你自己的素材",
+      "platform": "Mac"
+    },
+    {
+      "repo": "sichongzou", "name": "四重奏", "en": "Sichongzou", "group": "music", "install": "git",
+      "line": "给没有声音的画面配上四层声音",
+      "line_en": "Adds voice, music, sound effects and ambience to a silent video, with every effect placed on its frame",
+      "use": "画面做好了，还没有声音",
+      "say": "用四重奏给这段画面配声音",
+      "need": "ffmpeg、Python 3.11 以上、ACE-Step，还有一段自己的录音",
+      "platform": "Apple 芯片的 Mac",
+      "film": ["BV1YcCNzFEpi", "同一段画面，四层声音是怎么配的"]
     },
     {
       "repo": "qufeng-huanyou", "name": "曲风环游", "en": "Tune Around the World", "group": "music", "install": "plugin",
@@ -87,15 +96,6 @@
       "need": "Python 3.11 以上、曲风环游、Remotion 和 Suno 付费档",
       "platform": "只在 Apple 芯片的 Mac 上跑过",
       "film": ["BV1GU1gzJEEv", "《北纬30°》是怎么做的"]
-    },
-    {
-      "repo": "face-aligned-montage", "name": "人脸对齐快剪", "en": "Face-Aligned Montage", "group": "music", "install": "bundle",
-      "line": "几百张脸按节拍剪，眼睛位置不动",
-      "line_en": "Cuts hundreds of clips and photos of one face to the beat, with the eyes kept in the same spot",
-      "use": "攒了很多自拍，想剪一条同一张脸的卡点视频",
-      "say": "用人脸对齐快剪，把这个文件夹做成一条开场",
-      "need": "DaVinci Resolve、Python 和你自己的素材",
-      "platform": "Mac"
     },
     {
       "repo": "taowa", "name": "套娃", "en": "Taowa", "group": "flow", "install": "git",
@@ -125,6 +125,53 @@
       "need": "Python 3.9 以上",
       "platform": "都可以",
       "film": ["BV1VeCZz7EfJ", "skill 是如何练成的"]
+    }
+  ],
+  "_others": "不是 skill 的其他项目。只管横幅和主页卡片，不进总表；install 写 demo 的，安装脚本会告诉人怎么打开。",
+  "others": [
+    {
+      "repo": "xiaoka", "name": "小卡", "en": "Xiaoka", "where": "打开就能玩", "install": "demo",
+      "line": "three.js 做的小机器人，可以打开玩"
+    },
+    {
+      "repo": "tuotuo", "name": "坨坨", "en": "Tuotuo", "where": "打开就能玩",
+      "line": "把网络热词当真的 Mac 桌宠"
+    },
+    {
+      "repo": "tangdou", "name": "糖豆", "en": "Tangdou", "where": "打开就能玩",
+      "line": "养在 Mac 桌面上的一家果蝇"
+    },
+    {
+      "repo": "biecuewo", "name": "别Cue我", "en": "Don't Cue Me", "where": "打开就能玩",
+      "line": "国庆假期，谁的消息都不回"
+    },
+    {
+      "repo": "nyalang", "name": "猫猫语", "en": "Nya", "where": "打开就能玩",
+      "line": "我造的一门猫的语言"
+    },
+    {
+      "repo": "minimax-h3-studio", "name": "H3 Studio", "en": "H3 Studio", "where": "小工具",
+      "line": "在自己的 Mac 上生成视频"
+    },
+    {
+      "repo": "naiwa-beyond", "name": "奶蛙·彼岸", "en": "Naiwa Beyond", "where": "片子",
+      "line": "8 分 27 秒的 3D 动画短片"
+    },
+    {
+      "repo": "zafu68-living-woodblock", "name": "活的版画", "en": "Living Woodblock", "where": "片子",
+      "line": "把校园照片做成会动的木刻版画"
+    },
+    {
+      "repo": "midautumn-shanshui", "name": "中秋水墨山水", "en": "Mid-Autumn Shanshui", "where": "片子",
+      "line": "三十秒的水墨山水，一张图片都没用"
+    },
+    {
+      "repo": "microplastic-water-thesis-code", "name": "河流里的微塑料", "en": "Microplastics in Rivers", "where": "研究",
+      "line": "我硕士论文的代码和作图数据"
+    },
+    {
+      "repo": "skills", "name": "做视频用的 skill", "en": "Skills for making videos", "where": "总表",
+      "line": "一共十二个，挑一个装上就能用"
     }
   ]
 }

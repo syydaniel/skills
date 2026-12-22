@@ -60,6 +60,16 @@
       ]
     },
     {
+      "name": "face-aligned-montage",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/face-aligned-montage"
+      },
+      "description": "人脸对齐快剪：几百张脸按节拍剪，眼睛位置不动。Cuts hundreds of clips and photos of one face to the beat, with the eyes kept in the same spot.",
+      "homepage": "https://github.com/syydaniel/face-aligned-montage",
+      "category": "picture"
+    },
+    {
       "name": "qufeng-huanyou",
       "source": {
         "source": "github",
@@ -71,16 +81,6 @@
       "skills": [
         "./"
       ]
-    },
-    {
-      "name": "face-aligned-montage",
-      "source": {
-        "source": "github",
-        "repo": "syydaniel/face-aligned-montage"
-      },
-      "description": "人脸对齐快剪：几百张脸按节拍剪，眼睛位置不动。Cuts hundreds of clips and photos of one face to the beat, with the eyes kept in the same spot.",
-      "homepage": "https://github.com/syydaniel/face-aligned-montage",
-      "category": "music"
     },
     {
       "name": "duihua-bian-jineng",
