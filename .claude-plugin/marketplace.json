@@ -1,0 +1,99 @@
+{
+  "name": "syydaniel",
+  "owner": {
+    "name": "syydaniel"
+  },
+  "metadata": {
+    "description": "做视频用的 skill：写稿、配音、画面、音乐和整条流程。Skills for making videos with Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "renwei",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/renwei"
+      },
+      "description": "人味：查出稿子里的 AI 味，改回你自己的话。Finds the AI-sounding parts of a Chinese voice-over script and rewrites them in your own words.",
+      "homepage": "https://github.com/syydaniel/renwei",
+      "category": "voice",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "kaikou",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/kaikou"
+      },
+      "description": "开口：让克隆的声音，一开口就说人话。Makes a cloned voice sound like a person, from recording to final audio.",
+      "homepage": "https://github.com/syydaniel/kaikou",
+      "category": "voice",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "kazi",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/kazi"
+      },
+      "description": "卡字：讲解动画的画面，落在念到的那个字上。Makes explainer animation land on the exact word being spoken.",
+      "homepage": "https://github.com/syydaniel/kazi",
+      "category": "picture",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "zhenshi-kaiguan",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/zhenshi-kaiguan"
+      },
+      "description": "真实感开关：纯代码渲染，做得像拍出来的一样。Photoreal 3D shots from pure code, with seven rendering switches.",
+      "homepage": "https://github.com/syydaniel/zhenshi-kaiguan",
+      "category": "picture",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "qufeng-huanyou",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/qufeng-huanyou"
+      },
+      "description": "曲风环游：一首曲子进去，八个国家的版本出来。Turns one simple tune into versions from eight countries.",
+      "homepage": "https://github.com/syydaniel/qufeng-huanyou",
+      "category": "music",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "face-aligned-montage",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/face-aligned-montage"
+      },
+      "description": "人脸对齐快剪：几百张照片卡着拍子切，眼睛不挪位。Cuts hundreds of photos and clips to the beat with the eyes pinned in place.",
+      "homepage": "https://github.com/syydaniel/face-aligned-montage",
+      "category": "music"
+    },
+    {
+      "name": "duihua-bian-jineng",
+      "source": {
+        "source": "github",
+        "repo": "syydaniel/duihua-bian-jineng"
+      },
+      "description": "对话变技能：把来回改过的对话，整理成一个 skill。Turns a chat full of corrections into a reusable skill.",
+      "homepage": "https://github.com/syydaniel/duihua-bian-jineng",
+      "category": "flow",
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}

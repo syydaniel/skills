@@ -1,0 +1,25 @@
+name: 检查
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 说明、插件市场和安装名单是不是最新
+        run: python3 scripts/sync.py --check
+      - name: 安装脚本能不能用
+        run: |
+          export SKILLS_DIR="$RUNNER_TEMP/skills" SKILLS_SRC="$RUNNER_TEMP/src"
+          bash install.sh
+          bash install.sh renwei face-aligned-montage
+          bash install.sh --update
+          test -f "$SKILLS_DIR/renwei/SKILL.md"
+          test -f "$SKILLS_DIR/face-aligned-montage/SKILL.md"

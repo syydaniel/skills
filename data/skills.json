@@ -1,0 +1,140 @@
+{
+  "_说明": "全部说明的来源。改这里，再运行 python3 scripts/sync.py：总表、插件市场和安装脚本的名单会重新生成；加 --repos 目录，会把各仓库 README 里 series 标记之间的内容一起更新。",
+  "groups": [
+    {"key": "voice", "name": "写稿和声音", "en": "Script and voice"},
+    {"key": "picture", "name": "画面", "en": "Picture"},
+    {"key": "music", "name": "音乐和卡点", "en": "Music and beat-sync"},
+    {"key": "flow", "name": "整条流程", "en": "Full workflows"}
+  ],
+  "skills": [
+    {
+      "repo": "renwei", "name": "人味", "en": "Renwei", "group": "voice", "install": "plugin",
+      "line": "查出稿子里的 AI 味，改回你自己的话",
+      "line_en": "Finds the AI-sounding parts of a Chinese voice-over script and rewrites them in your own words",
+      "use": "稿子写好了，念出来却不像自己说的话",
+      "not": [["要的是克隆声音、配音", "kaikou"], ["想从写稿一路做到出片", "juzu"]],
+      "say": "用人味帮我改这篇口播稿",
+      "need": "Python 3.9 以上，不用装别的", "need_en": "Python 3.9+, nothing else", "platform": "都行", "platform_en": "Any", "stops": "先问清一句话主张和因果链，再动笔改",
+      "film": ["BV1gf12zEEhs", "一个视频讲清楚 AI 味到底是什么"],
+      "pairs": [["kaikou", "稿子改顺了，再用开口配成你自己的声音。"], ["juzu", "剧组写稿那一步用的套话检查，和这里是同一份。"]]
+    },
+    {
+      "repo": "kaikou", "name": "开口", "en": "Kaikou", "group": "voice", "install": "plugin",
+      "line": "让克隆的声音，一开口就说人话",
+      "line_en": "Makes a cloned voice sound like a person, from recording to final audio",
+      "use": "要用自己的声音配旁白，并且愿意花时间把它做到像真人",
+      "not": [["不想碰命令行，或者用的是 Windows", "shaguokelong-qwen-tts"], ["只想改稿子，不配音", "renwei"]],
+      "say": "用开口，帮我用自己的声音配这段旁白",
+      "need": "约 20 分钟录音，三个克隆模型都在本机跑", "need_en": "About 20 minutes of recording; three cloning models run locally", "platform": "Apple 芯片的 Mac", "platform_en": "Apple silicon Mac", "stops": "录音、挑参考、听成品时请你听",
+      "pairs": [["kazi", "先用开口配出旁白，再交给卡字让画面跟着声音走。"], ["renwei", "配出来听着像 AI 的句子，先用人味改稿再重配。"]]
+    },
+    {
+      "repo": "shaguokelong-qwen-tts", "name": "声音克隆傻瓜包", "en": "One-click voice cloning", "group": "voice", "install": "app",
+      "line": "点点网页，就能用自己的声音配音",
+      "line_en": "Clone your own voice from a local web page, no command line needed",
+      "use": "第一次克隆自己的声音，想双击安装、照着网页一步步点",
+      "not": [["要三个模型对比、每句挑四遍、做音效", "kaikou"]],
+      "say": "帮我装好声音克隆傻瓜包",
+      "need": "8 到 12 GB 空间，一个安静的房间", "need_en": "8 to 12 GB of space and a quiet room", "platform": "Apple 芯片的 Mac，或带 NVIDIA 显卡的 Windows", "platform_en": "Apple silicon Mac, or Windows with an NVIDIA GPU", "stops": "两轮盲选，你听着顺耳的留下",
+      "film": ["BV1p4C8zEEJk", "手把手教你在本地克隆自己的声音"],
+      "pairs": [["renwei", "配音之前先用人味改一遍稿子，效果差别很大。"], ["kazi", "配好的旁白可以直接交给卡字做画面。"]]
+    },
+    {
+      "repo": "kazi", "name": "卡字", "en": "Kazi", "group": "picture", "install": "plugin",
+      "line": "讲解动画的画面，落在念到的那个字上",
+      "line_en": "Makes explainer animation land on the exact word being spoken",
+      "use": "做任何题材的讲解动画，希望画面跟着旁白走",
+      "not": [["讲的就是一个 skill、MCP 或插件", "taowa"], ["B 站十到二十分钟的长视频", "juzu"], ["要照片一样真的 3D 镜头", "zhenshi-kaiguan"]],
+      "say": "用卡字做一条讲解视频，讲……",
+      "need": "Node.js、Python、ffmpeg；配音、对字和配乐的模型都在本机跑", "need_en": "Node.js, Python, ffmpeg; voice, alignment and music models run locally", "platform": "Apple 芯片的 Mac", "platform_en": "Apple silicon Mac", "stops": "稿子、配音、样片、成片，四处",
+      "pairs": [["kaikou", "想把配音做得更像真人，先走开口，再把旁白交给卡字。"], ["zhenshi-kaiguan", "讲解里要插一个写实镜头，用真实感开关做那一段。"], ["awesome-code-animation", "想换个画风，去代码画风图鉴按图挑工具。"]]
+    },
+    {
+      "repo": "zhenshi-kaiguan", "name": "真实感开关", "en": "Realism Switch", "group": "picture", "install": "plugin",
+      "line": "纯代码渲染，做得像拍出来的一样",
+      "line_en": "Photoreal 3D shots from pure code, with seven rendering switches",
+      "use": "要一个看着像实拍的 3D 镜头，又不想用视频生成模型或 Blender",
+      "not": [["要的是平面讲解动画", "kazi"], ["想要整套书房片场和机器人主持", "juzu"]],
+      "say": "用真实感开关做一段……的场景",
+      "need": "Node.js 18 以上、ffmpeg、Chrome", "need_en": "Node.js 18+, ffmpeg, Chrome", "platform": "在 Apple 芯片的 Mac 上验证过", "platform_en": "Verified on Apple silicon Macs", "stops": "先交镜头设计和灰模，再一级一级打开",
+      "film": ["BV179WZ6REYX", "七个开关分别做了什么"],
+      "film2": ["BV1fbsk6SERa", "第二版实测"],
+      "pairs": [["kazi", "写实镜头做好以后，放进卡字的讲解里对上字。"], ["xiaoka", "小卡的材质和光，就是照着这七级打开的。"]]
+    },
+    {
+      "repo": "xiaoka", "name": "小卡", "en": "Xiaoka", "group": "picture", "install": "demo",
+      "line": "电视机脑袋的主持小机器人，双击就能玩",
+      "line_en": "A TV-headed robot host built in three.js; double-click to play with it",
+      "use": "想给视频加一个会动、会对口型的小主持人，或者想知道它为什么看着像活的",
+      "not": [["要一套现成的做片流程", "juzu"]],
+      "say": "",
+      "need": "一个新版浏览器，不用装东西", "need_en": "A recent browser, nothing to install", "platform": "都行", "platform_en": "Any", "stops": "",
+      "film": ["BV1y9yuzAESs", "小卡是怎么做出来的"],
+      "pairs": []
+    },
+    {
+      "repo": "qufeng-huanyou", "name": "曲风环游", "en": "Tune Around the World", "group": "music", "install": "plugin",
+      "line": "一首曲子进去，八个国家的版本出来",
+      "line_en": "Turns one simple tune into versions from eight countries",
+      "use": "手上有一段旋律，想听它在日本、印度、西班牙会变成什么样",
+      "not": [["没有旋律，想从地形里长出一首", "dilixian-zuoqu"]],
+      "say": "用曲风环游，把《小星星》送去八个国家",
+      "need": "Python 和 fluidsynth；上色可选装 ACE-Step", "need_en": "Python and fluidsynth; ACE-Step is optional", "platform": "在 Apple 芯片的 Mac 上跑过", "platform_en": "Tested on Apple silicon Macs", "stops": "像不像，最后交给你的耳朵",
+      "film": ["BV1f2sj6GEN4", "把《茉莉花》送去八个国家"],
+      "pairs": [["dilixian-zuoqu", "地理线作曲用的就是这里的音阶和乐器。"]]
+    },
+    {
+      "repo": "dilixian-zuoqu", "name": "地理线作曲", "en": "Latitude Composer", "group": "music", "install": "git",
+      "line": "沿一条纬线走一圈，把海拔变成曲子",
+      "line_en": "Follows a line of latitude around the Earth and turns the elevation into music and a synced film",
+      "use": "想把一条真实的纬线做成一首曲子和一支 MV",
+      "not": [["已经有旋律，只想换地方风格", "qufeng-huanyou"]],
+      "say": "用地理线作曲，把北回归线变成一首歌",
+      "need": "Python 3.11 以上、曲风环游、Remotion，以及 Suno 付费档", "need_en": "Python 3.11+, Tune Around the World, Remotion, and a paid Suno plan", "platform": "在 Apple 芯片的 Mac 上跑过", "platform_en": "Tested on Apple silicon Macs", "stops": "每一步都停下来给你看或给你听",
+      "film": ["BV1GU1gzJEEv", "《北纬30°》是怎么做的"],
+      "pairs": [["qufeng-huanyou", "必须一起装，各地区的音阶和乐器都从那里来。安装脚本会自动带上。"]]
+    },
+    {
+      "repo": "face-aligned-montage", "name": "人脸对齐快剪", "en": "Face-Aligned Montage", "group": "music", "install": "bundle",
+      "line": "几百张照片卡着拍子切，眼睛不挪位",
+      "line_en": "Cuts hundreds of photos and clips to the beat with the eyes pinned in place",
+      "use": "有几百段自己的视频和照片，想做一条同一张脸的卡点快剪",
+      "not": [["画面要卡旁白的字，不是卡鼓点", "kazi"]],
+      "say": "用人脸对齐快剪，把这个文件夹做成一条开场",
+      "need": "DaVinci Resolve、Python、你自己的素材", "need_en": "DaVinci Resolve, Python and your own footage", "platform": "Mac", "platform_en": "Mac", "stops": "",
+      "pairs": [["kaikou", "仓库里还带一条做竖屏幕后讲解的流程，配音可以换成开口做的。"]]
+    },
+    {
+      "repo": "taowa", "name": "套娃", "en": "Taowa", "group": "flow", "install": "git",
+      "line": "把讲 skill 的视频从选题做到发布包",
+      "line_en": "Takes a video about an AI skill from topic to publish-ready package",
+      "use": "要讲一个 skill、MCP 或插件，教别人装上并用起来",
+      "not": [["讲的是别的题材", "kazi"], ["要三维片场、达芬奇出片的长视频", "juzu"]],
+      "say": "用套娃做一条讲某某 skill 的视频",
+      "need": "Node.js、ffmpeg、本机的配音和配乐模型，一段自己的录音", "need_en": "Node.js, ffmpeg, local voice and music models, and a recording of yourself", "platform": "Apple 芯片的 Mac", "platform_en": "Apple silicon Mac", "stops": "选题、稿子、成片，三处",
+      "pairs": [["duihua-bian-jineng", "先用对话变技能攒出一个 skill，再用套娃给它拍一条视频。"], ["renwei", "口播稿想再细改一遍，交给人味。"]]
+    },
+    {
+      "repo": "juzu", "name": "剧组", "en": "Juzu", "group": "flow", "install": "git",
+      "line": "一个人的知识视频剧组，从稿子到出片",
+      "line_en": "A one-person crew for long Bilibili explainers, from script to final cut",
+      "use": "做 B 站横屏、十到二十分钟的知识视频，从写稿到达芬奇出片都想让 AI 带着走",
+      "not": [["几分钟的讲解短片", "kazi"], ["讲的就是一个 skill", "taowa"], ["只缺其中一步", "skills"]],
+      "say": "用剧组做一期讲……的视频",
+      "need": "Node.js、Chrome、ffmpeg、达芬奇、本机的配音和作曲模型，一段自己的录音", "need_en": "Node.js, Chrome, ffmpeg, DaVinci Resolve, local voice and music models, and a recording of yourself", "platform": "Apple 芯片的 Mac", "platform_en": "Apple silicon Mac", "stops": "稿子、配乐、前三分钟样片、成片，四处",
+      "film": ["BV1iXsD6KEgT", "从改文案到出片的整套工作流"],
+      "pairs": [["renwei", "只想改稿子，单独用人味就够。"], ["kaikou", "想把配音做得更细，单独走开口。"], ["xiaoka", "片场里那个小机器人，单独的演示和代码在小卡。"]]
+    },
+    {
+      "repo": "duihua-bian-jineng", "name": "对话变技能", "en": "Chat to Skill", "group": "flow", "install": "plugin",
+      "line": "把来回改过的对话，整理成一个 skill",
+      "line_en": "Turns a chat full of corrections into a reusable skill",
+      "use": "同一件事跟 AI 交代了三遍以上，想让它以后自己会",
+      "not": [["只做一次的事", ""]],
+      "say": "把这段对话变成一个 skill",
+      "need": "Python 3.9 以上，不用装别的", "need_en": "Python 3.9+, nothing else", "platform": "都行", "platform_en": "Any", "stops": "每条规则都要你点头才写进去",
+      "film": ["BV1VeCZz7EfJ", "skill 是如何练成的"],
+      "pairs": [["taowa", "攒出来的 skill 想介绍给别人，用套娃拍一条视频。"]]
+    }
+  ]
+}
