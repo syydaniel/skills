@@ -104,8 +104,7 @@
       "use": "想介绍一个 skill 或者插件，教别人装上用起来",
       "say": "用套娃做一条讲某某 skill 的视频",
       "need": "Node.js、ffmpeg、ACE-Step，还有一段自己的录音",
-      "platform": "Apple 芯片的 Mac",
-      "film": ["BV1Bysj6CERg", "套娃的第一条，讲的是它自己"]
+      "platform": "Apple 芯片的 Mac"
     },
     {
       "repo": "juzu", "name": "剧组", "en": "Juzu", "group": "flow", "install": "git",

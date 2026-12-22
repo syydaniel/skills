@@ -101,7 +101,7 @@ Claude Code 的插件市场也可以装，不过只有这几个：`renwei`、`ka
 | [曲风环游](https://github.com/syydaniel/qufeng-huanyou) | 只在 Apple 芯片的 Mac 上跑过 | Python 和 fluidsynth，上色的话再装 ACE-Step | [看](https://www.bilibili.com/video/BV1f2sj6GEN4/) |
 | [地理线作曲](https://github.com/syydaniel/dilixian-zuoqu) | 只在 Apple 芯片的 Mac 上跑过 | Python 3.11 以上、曲风环游、Remotion 和 Suno 付费档 | [看](https://www.bilibili.com/video/BV1GU1gzJEEv/) |
 | [人脸对齐快剪](https://github.com/syydaniel/face-aligned-montage) | Mac | DaVinci Resolve、Python 和你自己的素材 |  |
-| [套娃](https://github.com/syydaniel/taowa) | Apple 芯片的 Mac | Node.js、ffmpeg、ACE-Step，还有一段自己的录音 | [看](https://www.bilibili.com/video/BV1Bysj6CERg/) |
+| [套娃](https://github.com/syydaniel/taowa) | Apple 芯片的 Mac | Node.js、ffmpeg、ACE-Step，还有一段自己的录音 |  |
 | [剧组](https://github.com/syydaniel/juzu) | Apple 芯片的 Mac | Node.js、ffmpeg、达芬奇、ACE-Step，还有一段自己的录音 | [看](https://www.bilibili.com/video/BV1iXsD6KEgT/) |
 | [对话变技能](https://github.com/syydaniel/duihua-bian-jineng) | 都可以 | Python 3.9 以上 | [看](https://www.bilibili.com/video/BV1VeCZz7EfJ/) |
 
